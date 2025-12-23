@@ -9,7 +9,7 @@ let page: Page | undefined;
 Given("I open google", async function () {
   browser = await chromium.launch({ headless: false });
   page = await browser.newPage();
-  await page.goto("https://www.google.com");
+  await page.goto("https:gitoogle.com");
 });
 
 Then("I should see title contains {string}", async function (text: string) {
